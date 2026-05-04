@@ -1,0 +1,80 @@
+{
+    "name": "ichava/ichava",
+    "description": "Laravel-native SVG icon management system with support for multi-variant, multi-category icon sets",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "icons",
+        "svg",
+        "ichava",
+        "blade-components"
+    ],
+    "homepage": "https://github.com/ichava/ichava",
+    "authors": [
+        {
+            "name": "Imani Manyara",
+            "email": "imani@simtabi.com",
+            "homepage": "https://simtabi.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-zip": "*",
+        "ajaxray/ansikit": "^0.3.1",
+        "illuminate/filesystem": "^10.0|^12.0|^13.0",
+        "illuminate/support": "^10.0|^12.0|^13.0",
+        "illuminate/view": "^10.0|^12.0|^13.0",
+        "laranail/packager": "^1.0@dev"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^10.0|^11.0",
+        "pestphp/pest": "^2.0|^3.0",
+        "pestphp/pest-plugin-laravel": "^2.0|^3.0",
+        "pestphp/pest-plugin-livewire": "^2.0|^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Simtabi\\Laranail\\Ichava\\": "src/",
+            "Simtabi\\Laranail\\Ichava\\Factories\\": "database/factories/",
+            "Simtabi\\Laranail\\Ichava\\Seeders\\": "database/seeders/"
+        },
+        "files": [
+            "helpers/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Simtabi\\Laranail\\Ichava\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Simtabi\\Laranail\\Ichava\\Providers\\IchavaServiceProvider"
+            ],
+            "aliases": {
+                "Ichava": "Simtabi\\Laranail\\Ichava\\Facades\\IchavaFacade"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "repositories": {
+        "laranail-packager": {
+            "type": "vcs",
+            "url": "https://github.com/laranail/packager"
+        }
+    },
+    "support": {
+        "source": "https://github.com/ichava/ichava",
+        "issues": "https://github.com/ichava/ichava/issues"
+    }
+}
